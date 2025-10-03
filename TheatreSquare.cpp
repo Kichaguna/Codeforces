@@ -1,0 +1,26 @@
+// * https://codeforces.com/problemset/problem/1/A
+#include <bits/stdc++.h>
+using namespace std;
+
+int main()
+{
+    unsigned long long int n, m, a, x, y;
+    cin >> n >> m >> a;
+    if (n % a != 0)
+    {
+        x = (n / a) + 1;
+    }
+    else
+    {
+        x = n / a;
+    }
+    if (m % a != 0)
+    {
+        y = (m / a) + 1;
+    }
+    else
+    {
+        y = m / a;
+    }
+    cout << x * y;
+}
